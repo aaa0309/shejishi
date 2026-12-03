@@ -1,0 +1,20 @@
+# Local tooling / temporary artifacts
+tmp/
+.pnpm-cache/
+.pnpm-store/
+.vite/
+.work/
+assets/
+out/
+scripts/
+template/
+tools/
+
+# Site dependencies and build output
+site/node_modules/
+site/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.local
